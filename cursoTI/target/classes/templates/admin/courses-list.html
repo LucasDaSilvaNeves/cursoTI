@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Cursos</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header>
+    <h1>Administração</h1>
+    <nav>
+        <a href="/courses">Público</a>
+        <a href="/admin/courses">Cursos</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <a href="/admin/courses/new" class="btn">+ Novo Curso</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Título</th><th>Horas</th><th>Preço</th><th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="c : ${courses}">
+                <td th:text="${c.id}"></td>
+                <td th:text="${c.title}"></td>
+                <td th:text="${c.hours}"></td>
+                <td th:text="${c.price}"></td>
+                <td>
+                    <a th:href="@{'/admin/courses/edit/' + ${c.id}}" class="btn">Editar</a>
+
+                    <form th:action="@{'/admin/courses/delete/' + ${c.id}}" 
+                          method="post" style="display:inline;">
+                        <button class="btn" style="background:#d9534f"
+                                onclick="return confirm('Excluir?')">Excluir</button>
+                    </form>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

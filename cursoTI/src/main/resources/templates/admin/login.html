@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Login</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="login-box">
+    <h1>Área Admin</h1>
+
+    <form th:action="@{/admin/login}" method="post">
+
+        <label>Usuário</label>
+        <input name="username" required>
+
+        <label>Senha</label>
+        <input type="password" name="password" required>
+
+        <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">Entrar</button>
+    </form>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* ---- RESET ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    padding-bottom: 40px;
+}
+
+/* ---- HEADER ---- */
+header {
+    width: 100%;
+    background: #2d6cdf;
+    padding: 16px 30px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* ---- CONTAINER ---- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* ---- CARD LIST ---- */
+.course-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.course-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2d6cdf;
+}
+
+.course-info {
+    margin-top: 10px;
+    color: #555;
+}
+
+/* ---- BUTTONS ---- */
+button, .btn {
+    background: #2d6cdf;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover {
+    background: #1d4fbf;
+}
+
+/* ---- TABLE ---- */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+table thead {
+    background: #2d6cdf;
+    color: white;
+}
+
+table td, table th {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ---- FORM ---- */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    height: 120px;
+}
+
+/* ---- LOGIN PAGE ---- */
+.login-box {
+    width: 350px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2d6cdf;
+}

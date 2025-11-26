@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Cursos</h1>
+    <nav>
+        <a href="/courses">Início</a>
+        <a href="/admin/courses">Admin</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Lista de Cursos</h2>
+
+    <div th:each="c : ${courses}" class="course-card">
+        <a th:href="@{'/courses/' + ${c.id}}" class="course-title" th:text="${c.title}"></a>
+
+        <p class="course-info">
+            <strong>Carga Horária:</strong> <span th:text="${c.hours}"></span> horas<br>
+            <strong>Preço:</strong> R$ <span th:text="${c.price}"></span>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

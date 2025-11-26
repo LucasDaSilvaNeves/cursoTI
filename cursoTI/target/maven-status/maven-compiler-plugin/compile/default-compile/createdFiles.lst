@@ -1,0 +1,10 @@
+com\example\courses\config\SecurityConfig.class
+com\example\courses\CourseManagementApplication.class
+com\example\courses\controller\web\WebController.class
+com\example\courses\controller\web\LoginController.class
+com\example\courses\controller\api\CourseApiController.class
+com\example\courses\config\DataInitializer.class
+com\example\courses\model\Course.class
+com\example\courses\controller\web\AdminController.class
+com\example\courses\service\CourseService.class
+com\example\courses\repository\CourseRepository.class
